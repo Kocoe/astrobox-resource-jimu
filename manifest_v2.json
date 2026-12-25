@@ -1,0 +1,81 @@
+{
+  "item": {
+    "id": "jimu",
+    "restype": "canopus",
+    "name": "Cue快捷指令",
+    "description": "这是针对小米手环适配的快捷指令与自动化软件，允许用户通过手环端编写与执行，还有安卓同步器app参与分享，ai辅助创作等功能",
+    "preview": [
+      "media/1000051088.jpg"
+    ],
+    "icon": "media/1000051086.png",
+    "cover": "media/1000051087.jpg",
+    "author": [
+      {
+        "name": "bandbbs_1162091",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "安卓同步器 必下",
+      "url": "https://pan.quark.cn/s/3209c8f0c7b6",
+      "icon": "download"
+    }
+  ],
+  "downloads": {
+    "xmb11": {
+      "version": "13.2.0",
+      "file_name": "downloads/Cue快捷指令-v13.2-手环11.canopus",
+      "versionCode": 1320,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.139",
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.211",
+          "xiaomi-band-11-4.100.230"
+        ]
+      }
+    },
+    "xmb10p": {
+      "version": "13.2.0",
+      "file_name": "downloads/Cue快捷指令-v13.2-手环10Pro.canopus",
+      "versionCode": 1320,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.036",
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    },
+    "xmb9p": {
+      "version": "13.2.0",
+      "file_name": "downloads/Cue快捷指令-v13.2-手环9Pro.canopus",
+      "versionCode": 1320,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-9-pro-3.1.190"
+        ]
+      }
+    },
+    "xmb10": {
+      "version": "13.2.0",
+      "file_name": "downloads/Cue快捷指令-v13.2-手环10.canopus",
+      "versionCode": 1320,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
